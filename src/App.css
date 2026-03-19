@@ -1,38 +1,195 @@
-.App {
+
+:root {
+  --couleur-principale: #6c5ce7;
+  --couleur-secondaire: #00cec9;
+  --couleur-fond: #dfe6e9;
+  --couleur-texte: #2d3436;
+}
+
+body {
+  background-color: var(--couleur-fond);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 20px;
+}
+
+.conteneur-site {
+  max-width: 1200px;
+  margin: 0 auto;
+  background-color: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(108, 92, 231, 0.3);
+}
+
+.banniere-site {
+  background-color: var(--couleur-principale);
+  color: white;
+  padding: 15px 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.titre-site {
+  margin: 0;
+  font-size: 2.2em;
+  letter-spacing: 2px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.menu-navigation {
+  background-color: white;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  border: 1px solid #ddd;
+  text-align: center;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+.lien-menu {
+  display: inline-block;
+  margin: 0 15px;
+  padding: 8px 20px;
+  color: var(--couleur-principale);
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 25px;
+  transition: all 0.3s;
+}
+
+.lien-menu:hover {
+  background-color: var(--couleur-principale);
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.bloc-fonctionnalite {
+  background-color: #f8f9fa;
+  border: 2px solid var(--couleur-secondaire);
+  border-radius: 10px;
+  padding: 20px;
+  margin: 20px 0;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.titre-bloc {
+  color: var(--couleur-principale);
+  margin-top: 0;
+  border-bottom: 2px solid var(--couleur-secondaire);
+  padding-bottom: 10px;
+}
+
+.bouton-action {
+  background-color: var(--couleur-principale);
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  margin: 5px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.3s;
+}
+
+.bouton-action:hover {
+  background-color: #5649c0;
+}
+
+.bouton-danger {
+  background-color: #d63031;
+}
+
+.bouton-danger:hover {
+  background-color: #b71c1c;
+}
+
+.bouton-succes {
+  background-color: #00b894;
+}
+
+.bouton-succes:hover {
+  background-color: #00997a;
+}
+
+.indicateur-positif {
+  background-color: #d4edda;
+  color: #155724;
+  padding: 12px;
+  border-radius: 5px;
+  border-left: 5px solid #28a745;
+}
+
+.indicateur-negatif {
+  background-color: #f8d7da;
+  color: #721c24;
+  padding: 12px;
+  border-radius: 5px;
+  border-left: 5px solid #dc3545;
+}
+
+.chiffre-important {
+  font-size: 1.5em;
+  font-weight: bold;
+  color: var(--couleur-principale);
+}
+
+.liste-articles {
+  list-style: none;
+  padding: 0;
+}
+
+.element-liste {
+  background-color: white;
+  border: 1px solid #ddd;
+  margin: 8px 0;
+  padding: 12px 15px;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: transform 0.2s;
+}
+
+.element-liste:hover {
+  transform: translateX(5px);
+  border-left: 5px solid var(--couleur-principale);
+}
+
+.prix-article {
+  background-color: var(--couleur-principale);
+  color: white;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+.groupe-formulaire {
+  margin-bottom: 15px;
+}
+
+.etiquette-form {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: var(--couleur-texte);
+}
+
+.champ-form {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid #ddd;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.champ-form:focus {
+  border-color: var(--couleur-principale);
+  outline: none;
+}
+
+.pied-page {
+  text-align: center;
+  margin-top: 30px;
+  padding: 20px;
+  background-color: #f1f3f4;
+  border-radius: 10px;
+  color: #636e72;
 }
